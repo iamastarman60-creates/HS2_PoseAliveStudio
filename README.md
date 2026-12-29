@@ -1,23 +1,22 @@
-# HS2_PoseAliveStudio
-PoseAliveStudio-by IamaStarMan — an all-in-one interactive posing, surface contact pinning, procedural life, and Timeline 1.5.6+ keyframe baker plugin for Honey Select 2 (StudioNEOV2).
-
 <div align="center">
 
-# PoseAliveStudio v1.0.0
+# PoseAliveStudio v1.0.1
 **All-in-One Interactive Posing, Facial/Tongue Rigging, Soft-Body Physics, Animation & AI Studio Workbench for Honey Select 2 DX (`StudioNEOV2`)**
 
 *by IamaStarman*
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-38BDF8?style=for-the-badge)](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases)
+[![Release](https://img.shields.io/badge/Release-v1.0.1-38BDF8?style=for-the-badge)](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases#release-v1.0.1)
 [![Game](https://img.shields.io/badge/Game-HS2%20DX%20%7C%20StudioNEOV2-1E293B?style=for-the-badge)](#requirements)
 [![BepInEx](https://img.shields.io/badge/BepInEx-5.4%2B-10B981?style=for-the-badge)](#requirements)
 [![HS2-Studio-MCP](https://img.shields.io/badge/Bundled-HS2--Studio--MCP%20v1.0.0-F59E0B?style=for-the-badge)](#ai-directed-studio-hs2-studio-mcp)
 
-### [⬇️ Download PoseAliveStudio v1.0.0 (.zip)](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases) • [📖 Complete User Guide (PDF)](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/blob/main/PoseAliveStudio%20v1.0.0%20%E2%80%94%20Complete%20User%20Guide.pdf)
+### [⬇️ Download PoseAliveStudio v1.0.1 (.zip)](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases#release-v1.0.1) • [📖 Complete User Guide (PDF)](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/blob/main/PoseAliveStudio%20v1.0.0%20%E2%80%94%20Complete%20User%20Guide.pdf) • [🤖 PoseBridge v3 AI Prompt](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/blob/main/PoseBridge_v3_AI_Prompt.md)
 
 </div>
 
-> **Download Note:** This repository hosts official compiled releases and documentation only. Download **`HS2_PoseAliveStudio_v1.0.0.zip`** from the **[Releases](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases)** page *(ignore GitHub's automatic `Source code` archives, which only contain documentation files)*.
+> **Download Note:** This repository hosts official compiled releases and documentation only. Download **`HS2_PoseAliveStudio_v1.0.1.zip`** from the **[Releases](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases#release-v1.0.1)** page *(ignore GitHub's automatic `Source code` archives, which only contain documentation files)*.
+
+> **🛠️ Latest Update (`v1.0.1`):** Fixed left-click lockout in BepInEx `ConfigurationManager` (`F1`) and other IMGUI plugins when PoseAliveStudio is open, added PAS-scoped `hotControl` cleanup, paused Surface Contact Picker while `F1` is open, and hardened modal popover input guards.
 
 ---
 
@@ -31,7 +30,7 @@ PoseAliveStudio unifies seven StudioNEOV2 workspaces inside one dockable dark-mo
 * **◐ `SOFT` — Default-OFF Soft-Body Physics (`Squish`):** Real-time skin and layered garment deformation around hands, cheeks, props, and partner characters. Starts **OFF by default (`0.00 ms` CPU cost)** and flushes cleanly to `0.0 mm` in a single frame when toggled off.
 * **⊕ `PINS` & Universal 12-Zone Locks:** Surface-raycast **Self-Touch** with **Finger Auto-Wrap**, floor pins with millimeter nudge, global 12-Zone Body Locks, 2-Actor Align presets (`FaceToFace`, `BehindHug`, `Lap`), **Continuous Mounts**, and Camera / Mutual Partner **Head Aim-At**.
 * **▶ `ANIM` — Key Poses, Rhythm, Gimmicks & Timeline Bake:** Key pose CRUD with 6 easing curves, **Sequence** and BPM-synced **Rhythm** playback, **Procedural Life**, 3D **Gimmicks** with live 3D Scope, **Oral Motion** loops, and **1-click HS2 Timeline `1.5.6+` Keyframe Baking** for VideoExport MP4 rendering.
-* **▤ `LIB` — Saved Clips, `.dat` Mixer & Pose Bridge:** Save/reload reusable `.posealive.json` clips, blend specific body zones (e.g., Upper Body only) from existing HS2 `.dat` pose packs (`0–100%`), and import external `.posebridge.json` motion files.
+* **▤ `LIB` — Saved Clips, `.dat` Mixer & Pose Bridge:** Save/reload reusable `.posealive.json` clips, blend specific body zones (e.g., Upper Body only) from existing HS2 `.dat` pose packs (`0–100%`), and import external `.posebridge.json` motion files generated with the **[PoseBridge v3 AI Prompt](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/blob/main/PoseBridge_v3_AI_Prompt.md)**.
 * **⚡ Studio Pro UX:** Wide (`980px`), Compact (`660px`), and Collapsed Pill (`476×42`) modes, searchable `Ctrl+K` Command Palette, 3 high-contrast themes (**Obsidian Prism**, **Warm Amber**, **Cool Cyan**), and live UI scaling (`1.00x–1.45x`).
 
 ---
@@ -47,7 +46,7 @@ PoseAliveStudio unifies seven StudioNEOV2 workspaces inside one dockable dark-mo
 
 ## 🚀 Quick Installation
 
-1. Open the **[Releases](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases)** page and download **`HS2_PoseAliveStudio_v1.0.0.zip`**.
+1. Open the **[Releases](https://github.com/iamastarman60-creates/HS2_PoseAliveStudio/releases#release-v1.0.1)** page and download **`HS2_PoseAliveStudio_v1.0.1.zip`**.
 2. Extract the **`BepInEx`** folder directly into your Honey Select 2 root directory (`<HS2_ROOT>`) so both plugins land at:
    ```text
    <HS2_ROOT>\BepInEx\plugins\PoseAliveStudio.dll
